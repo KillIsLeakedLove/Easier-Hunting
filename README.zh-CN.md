@@ -54,3 +54,9 @@ Only use retries and easier knockdown offline / solo / in private sessions.
 py -3 tools\build_mod.py
 py -3 tools\verify_dist.py
 ```
+
+## 许可证 / License
+
+本项目的原创脚本、工具和文档采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。本许可不涵盖[从游戏提取的数据](source/SOURCE_ORIGINS.md)、分发包中的游戏素材或其他第三方内容。相关权利归各自权利人所有。
+
+The original scripts, tools, and documentation are licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE). This license excludes [extracted game data](source/SOURCE_ORIGINS.md), game assets in the distributed archive, and other third-party material. Their respective owners retain all rights.
